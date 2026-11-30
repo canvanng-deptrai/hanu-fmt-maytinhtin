@@ -493,6 +493,29 @@
   .crumb:hover{color:var(--ink);}
   .crumb-sep{color:var(--rule);margin:0 6px;}
 
+  /* nút "Đổi khoá / ngành" nổi bật */
+  .crumb.crumb-switch{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin-top:6px;
+    padding:10px 18px;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    text-decoration:none;
+    color:#fff;
+    background:var(--brass);
+    border:1px solid var(--brass-dark);
+    border-radius:2px;
+    box-shadow:0 2px 0 var(--brass-dark);
+    transition:background 0.15s,transform 0.1s,box-shadow 0.1s;
+  }
+  .crumb.crumb-switch:hover{background:var(--brass-dark);color:#fff;}
+  .crumb.crumb-switch:active{transform:translateY(2px);box-shadow:none;}
+  .crumb.crumb-switch:focus-visible{outline:2px solid var(--ink);outline-offset:2px;}
+
   .year-tabs{
     display:flex;
     gap:8px;
@@ -569,7 +592,7 @@
         <p class="eyebrow" id="calcEyebrow">HANU · Ngành ...</p>
         <h1 id="calcTitle">Máy tính tín chỉ</h1>
         <p class="sub">Tick môn đã học, hoặc nhập số tín quy đổi — kết quả cập nhật ngay.</p>
-        <p class="sub"><button class="crumb" id="backToLandingBtn">← Đổi khoá / ngành</button></p>
+        <p class="sub"><button class="crumb crumb-switch" id="backToLandingBtn">← Đổi khoá / ngành</button></p>
       </div>
       <div class="header-actions">
         <button class="btn" id="resetBtn">Xoá tiến độ</button>
